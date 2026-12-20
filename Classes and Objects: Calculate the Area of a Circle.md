@@ -12,8 +12,19 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-Add code here
+import math
+
+class cse:
+    def mech(self, r):
+        area = math.pi * r * r
+        print("Area of circle:", area)
+
+r = float(input("Enter radius: "))
+obj = cse()
+obj.mech(r)
 
 ## Output
+<img width="377" height="216" alt="image" src="https://github.com/user-attachments/assets/5c69caf2-5965-481f-968e-51ceb9ff4025" />
 
 ## Result
+Thus, the Python program to calculate the area of a circle using class and object was executed successfully.
